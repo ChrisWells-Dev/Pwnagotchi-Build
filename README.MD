@@ -1,4 +1,4 @@
-https://maker.pro/storage/ZTUXLMv/thumb/ZTUXLMvJ55MXtwzsl3WyvU2I0ScK53cmLet0JBGT.png# Pwnagotchi - 3D Printed Case Build Log
+# Pwnagotchi - 3D Printed Case Build Log
 
 > A portable WiFi handshake collector built on a Raspberry Pi Zero W, Waveshare 2.13" e-ink display, UPS-Lite battery board, and PCF8523 RTC module. Housed in a custom 3D printed copper PLA case.
 
